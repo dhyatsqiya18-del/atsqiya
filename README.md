@@ -30,5 +30,3 @@ Event `input` terjadi langsung pada setiap ketikan, hapusan, atau tempelan (*pas
 - **Alert:** Dipakai untuk informasi esensial atau kesalahan formulir yang perlu diperhatikan di halaman, misalnya *"NIM 2310010099 sudah terdaftar."*
 - **Modal:** Dipakai untuk keputusan yang harus diambil sekarang atau dialog interaktif yang menahan fokus sampai direspons, misalnya konfirmasi *"Hapus data Rina Aulia?"* atau modal *Detail* / *Tambah Mahasiswa*.
 ```[cite: 2, 3, 4, 5, 6, 7, 9, 10, 18]
-
-Semangat ngebutnya ya, semoga beres tepat waktu sebelum besok pagi! Kalau masih ada bagian yang perlu dirapikan lagi, kabari saja.
